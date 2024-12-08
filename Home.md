@@ -17,7 +17,7 @@ DanOS is not just about building an operating system; it’s a journey into unde
 
 ## Table of Contents
 
-- [Getting Started](https://github.com/Dan13615/Dan-kernel/wiki/Home/_edit#getting-started)
+- [Getting Started](https://github.com/Dan13615/Dan-kernel/wiki/Home/getting-started)
 - [Project Structure](https://github.com/Dan13615/Dan-kernel/wiki/Home/_edit#project-structure)
 - [Setup and Installation](https://github.com/Dan13615/Dan-kernel/wiki/Home/_edit#setup-and-installation)
 - [Usage](https://github.com/Dan13615/Dan-kernel/wiki/Home/_edit#usage)
