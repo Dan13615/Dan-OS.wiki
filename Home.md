@@ -11,6 +11,8 @@ DanOS is a personal project aimed at developing a fully functional operating sys
 - Educational Value: Serve as a hands-on exploration of low-level programming, computer architecture, and systems design.
 - Scalability: Establish a foundation for future expansions, such as file systems, networking, and graphical user interfaces.
 
-### Why DanOS? DanOS is not just about building an operating system; it’s a journey into understanding the inner workings of computers, mastering C and assembly programming, and creating something uniquely tailored to the vision of its creator.
+## Why DanOS? 
+
+DanOS is not just about building an operating system; it’s a journey into understanding the inner workings of computers, mastering C and assembly programming, and creating something uniquely tailored to the vision of its creator.
 
  
