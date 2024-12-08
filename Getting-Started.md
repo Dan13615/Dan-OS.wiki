@@ -52,14 +52,12 @@ make clean # Cleaning the build
 make help  # for more commands
 ```
 
-### Step 3: Test the build
-
 Exit the docker environment to prevent errors:
 ```
 exit
 ```
 
-## Step 4: Emulate
+## 3. Emulate
 
 You can emulate your operating system using [Qemu](https://www.qemu.org/):
 ```
@@ -72,7 +70,7 @@ make build
 
 - You also should be able to load the operating system on a USB drive and boot into it when you turn on your computer, check your BIOS setup to unable secure boot options and enable legacy boot.
 
-## Step 5: Cleanup
+## 4.: Cleanup
 
 Remove the build-evironment image:
 
