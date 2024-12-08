@@ -1,3 +1,5 @@
+# Project Architecture
+
 ```
 .
 ├── build/
@@ -31,3 +33,10 @@
             └── boot/
                 └── grub/
                     └── grub.cfg
+```
+
+# Key Files and Directories
+
+- src/: Contains all the source code.
+- docs/: Contains user guides, references, and other documentation.
+- tests/: Contains test cases for the project.
