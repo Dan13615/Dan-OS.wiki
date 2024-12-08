@@ -12,21 +12,12 @@
 ├── README.md                   # Project overview
 ├── src/                        # source files
 │   ├── bootloader/             # bootloader source files
-│   │   ├── header.asm
-│   │   ├── main64.asm
-│   │   └── main.asm
 │   ├── kernel/                 # kernel source files
 │   │   ├── includes/           # included kernel files 
-│   │   │   ├── string.h
-│   │   │   ├── tty.h
-│   │   │   └── vga.h
 │   │   ├── kernel.c            # kernel entry point
 │   │   ├── string/             # string manipulations
-│   │   │   └── length.c
-│   │   └── tty                 # tty kernel sources
-│   │       └── tty.c
-│   └── linker                  # linker for building project
-│       └── linker.ld
+│   │   └── tty/                # tty kernel sources
+│   └── linker/                 # linker for building project
 └── target/                     # configuration for the build target 
     └── x86_64/
         └── iso/
@@ -40,3 +31,5 @@
 - src/: Contains all the source code.
 - docs/: Contains user guides, references, and other documentation.
 - tests/: Contains test cases for the project.
+- build/: Contains the built image
+- target/: Contains configuration files for build process
